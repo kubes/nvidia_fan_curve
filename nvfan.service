@@ -1,0 +1,11 @@
+[Unit]
+Description=NVML GPU Fan Control
+After=multi-user.target nvidia-persistence.service
+
+[Service]
+ExecStart=/usr/local/bin/nvfan.py
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target
